@@ -1,0 +1,3 @@
+Protocol 1: Full Train + Test Gallery Search
+Gallery contains all real training images and real test images.
+For each query, the query subject's target and its age variations (same view and BMI) are kept, but other 15 variations of the query subject are removed.

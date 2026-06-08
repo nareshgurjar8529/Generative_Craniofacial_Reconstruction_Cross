@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Mac
+.DS_Store
+
+# Data, Checkpoints, and Models (DO NOT COMMIT)
+data/*
+checkpoints/*
+models/*
+lightning_logs/
+
+# Heavy outputs (DO NOT COMMIT)
+outputs/*
+*.log

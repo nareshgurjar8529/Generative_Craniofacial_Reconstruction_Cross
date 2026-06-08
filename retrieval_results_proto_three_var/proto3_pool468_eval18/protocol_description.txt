@@ -1,0 +1,3 @@
+Protocol 3: Test Gallery Same Variation Search (View Independent)
+Gallery contains only the same age and BMI condition target images of other test subjects (both frontal and lateral allowed).
+The query subject's target and its age variations (same view and BMI) are kept as positive matches.

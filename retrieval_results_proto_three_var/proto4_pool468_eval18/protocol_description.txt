@@ -1,0 +1,3 @@
+Protocol 4: Test Gallery Same Variation Search (Same View)
+Gallery contains only the same age, BMI condition, and view target images of other test subjects.
+The query subject's target and its age variations (same view and BMI) are kept as positive matches.
